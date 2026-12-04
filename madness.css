@@ -1,4 +1,102 @@
 
+/* KIRACODES — POST */
+
+/* Estrutura geral */
+#kc-post {
+    width: 600px;
+    margin: 0 auto;
+    background: var(--kc-bg1);
+    padding: 4px;
+    border: 1px solid var(--kc-bg2);
+    border-radius: 6px;
+    color: var(--kc-text);
+    box-sizing: border-box;
+}
+
+#kc-post .kc-frame {
+    background: var(--kc-bg2);
+    border-radius: 6px;
+    padding: 14px;
+    box-sizing: border-box;
+}
+
+/* Header */
+#kc-post .kc-head {
+    position: relative;
+}
+
+#kc-post .kc-banner {
+    height: 220px;
+    border-radius: 4px;
+    background-size: cover;
+    background-position: center;
+    filter: grayscale(100%) contrast(105%) brightness(55%);
+    transition: filter .6s ease;
+}
+
+#kc-post .kc-head:hover .kc-banner {
+    filter: grayscale(60%) contrast(105%) brightness(65%);
+}
+
+#kc-post .kc-spine {
+    position: absolute;
+    top: 12px;
+    right: -4px;
+    z-index: 2;
+    writing-mode: vertical-rl;
+    font-family: 'Archivo', sans-serif;
+    font-size: 7px;
+    font-weight: 700;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: var(--kc-accent);
+    background: var(--kc-bg2);
+    padding: 14px 5px;
+    border-radius: 3px;
+}
+
+#kc-post .kc-title {
+    position: relative;
+    z-index: 2;
+    margin-top: -72px;
+    padding-left: 26px;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 52px;
+    line-height: 78%;
+    letter-spacing: -1px;
+}
+
+#kc-post .kc-title o {
+    color: transparent;
+    -webkit-text-stroke: 1px var(--kc-accent);
+    font-style: italic;
+}
+
+#kc-post .kc-title s {
+    text-decoration: none;
+    color: var(--kc-text);
+}
+
+/* Lyric */
+#kc-post .kc-lyric {
+    width: 55%;
+    margin: 55px auto 0;
+    font-family: 'Archivo', sans-serif;
+    font-size: 9px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    line-height: 200%;
+    text-align: center;
+    color: var(--kc-accent2);
+    border-top: 1px solid var(--kc-accent2);
+    border-bottom: 1px solid var(--kc-accent2);
+    padding: 16px 10px;
+}
+
 /* Body */
 #kc-post .kc-body {
     width: 78%;
@@ -30,4 +128,104 @@
 #kc-post .kc-body b {
     font-weight: 600;
     color: var(--kc-accent);
+}
+
+/* Footer */
+#kc-post .kc-foot {
+    width: 78%;
+    margin: 0 auto;
+    padding-bottom: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 0 20px;
+}
+
+#kc-post .kc-notes {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 17px;
+    font-style: italic;
+    line-height: 150%;
+}
+
+#kc-post .kc-notes b {
+    font-weight: 700;
+    font-size: 19px;
+    color: var(--kc-accent);
+}
+
+#kc-post .kc-notes i {
+    font-style: normal;
+    font-family: 'Archivo', sans-serif;
+    font-size: 8px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--kc-accent2);
+}
+
+#kc-post .kc-notes i a,
+#kc-post .kc-notes i a:link,
+#kc-post .kc-notes i a:visited,
+#kc-post .kc-notes i a:active {
+    color: var(--kc-accent2) !important;
+    text-decoration: none !important;
+    border-bottom: 0 !important;
+}
+
+#kc-post .kc-notes i a:hover {
+    color: var(--kc-accent2) !important;
+    text-decoration-line: underline;
+    text-decoration-color: var(--kc-accent2-underline) !important;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+    border-bottom: 0;
+}
+
+#kc-post .kc-tags {
+    display: flex;
+    gap: 0 6px;
+}
+
+#kc-post .kc-tags span {
+    font-family: 'Archivo', sans-serif;
+    font-size: 7px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    background: var(--kc-accent);
+    color: var(--kc-bg2);
+    padding: 4px 10px;
+    border-radius: 4px;
+    transition: background .3s ease;
+}
+
+#kc-post .kc-tags span:hover {
+    background: var(--kc-text);
+}
+
+/* Credit — DO NOT REMOVE */
+.kc-credit {
+    width: 600px;
+    margin: 2px auto 0;
+    text-align: center;
+}
+
+.kc-credit a {
+    font-family: 'Archivo', sans-serif;
+    font-size: 7px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--kc-accent2);
+}
+
+.vr-post-body .postcolor .kc-credit a,
+.vr-post-body .postcolor .kc-credit a:link,
+.vr-post-body .postcolor .kc-credit a:visited,
+.vr-post-body .postcolor .kc-credit a:active,
+.vr-post-body .postcolor .kc-credit a:hover {
+    color: var(--kc-accent2) !important;
+    text-decoration: none !important;
+    border-bottom: 0 !important;
 }
