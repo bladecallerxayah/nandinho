@@ -1,0 +1,172 @@
+
+/* REFERENCE POST */
+
+.refpost,
+.refpost * {
+  box-sizing: border-box !important;
+}
+
+.refpost {
+  --rp-accent: #542e32;
+  --rp-text: #393536;
+  --rp-border: rgba(70, 65, 65, .13);
+
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 auto !important;
+  padding: 42px 10px 32px !important;
+  color: var(--rp-text) !important;
+  font-family: Arial, sans-serif !important;
+}
+
+/* HEADER */
+
+.refpost-header {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  margin: 0 auto 36px !important;
+}
+
+/* AVATAR */
+
+.refpost-avatar {
+  width: 105px !important;
+  height: 105px !important;
+  padding: 5px !important;
+  margin: 0 0 19px !important;
+  overflow: hidden !important;
+  border: 1px solid rgba(70, 50, 50, .35) !important;
+  border-radius: 50% !important;
+  box-shadow: 0 0 22px rgba(0, 0, 0, .13) !important;
+}
+
+.refpost-avatar img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+}
+
+/* IDENTIFICATION */
+
+.refpost-info {
+  width: 165px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  text-align: left !important;
+}
+
+.refpost-written {
+  display: block !important;
+  margin: 0 0 5px !important;
+  color: #777171 !important;
+  font-family: Arial, sans-serif !important;
+  font-size: 7px !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  letter-spacing: 1.7px !important;
+  text-transform: uppercase !important;
+}
+
+.refpost-name {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #302b2b !important;
+  font-family: "Old Standard TT", Georgia, serif !important;
+  font-size: 17px !important;
+  font-weight: 900 !important;
+  line-height: 1.15 !important;
+  letter-spacing: 1px !important;
+  text-transform: uppercase !important;
+}
+
+/* TEXT BOX */
+
+.refpost-box {
+  width: 100% !important;
+  min-height: 300px !important;
+  margin: 0 !important;
+  padding: 46px 50px !important;
+  border: 1px solid var(--rp-border) !important;
+  background: transparent !important;
+}
+
+/* POST TEXT */
+
+.refpost-text {
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: var(--rp-text) !important;
+  font-family: Arial, sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  line-height: 1.75 !important;
+  text-align: justify !important;
+  white-space: pre-line !important;
+}
+
+/* SPEECH HIGHLIGHT */
+
+.refpost-speech {
+  display: inline !important;
+  padding: 2px 5px !important;
+  border-radius: 2px !important;
+  background: var(--rp-accent) !important;
+  color: #e4d8d5 !important;
+  font-family: Georgia, serif !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  line-height: inherit !important;
+  box-decoration-break: clone !important;
+  -webkit-box-decoration-break: clone !important;
+}
+
+/* FORMATTING */
+
+.refpost-text b,
+.refpost-text strong {
+  font-weight: 700 !important;
+}
+
+.refpost-text i,
+.refpost-text em {
+  font-style: italic !important;
+}
+
+.refpost-text u {
+  text-underline-offset: 3px !important;
+}
+
+/* MOBILE */
+
+@media (max-width: 520px) {
+  .refpost {
+    padding: 32px 10px 24px !important;
+  }
+
+  .refpost-avatar {
+    width: 95px !important;
+    height: 95px !important;
+  }
+
+  .refpost-box {
+    min-height: 260px !important;
+    padding: 30px 22px !important;
+  }
+
+  .refpost-text,
+  .refpost-speech {
+    font-size: 12px !important;
+  }
+
+  .refpost-text {
+    line-height: 1.65 !important;
+  }
+}
